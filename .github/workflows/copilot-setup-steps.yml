@@ -13,7 +13,7 @@ jobs:
       # If you want to clone the repository as part of your setup steps, for example to install dependencies, you'll need the `contents: read` permission. If you don't clone the repository in your setup steps, Copilot will do this for you automatically after the steps complete.
       contents: read
     steps:
-      - uses: openai/fence@64ad96a236390c25e7d2c37b512a7a0bbeb4a3a0 # pin@v0.16.0
+      - uses: openai/fence@5535fc9f7c81384d308ffe32b83501f1d3d29b5c # pin@v0.17.0
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # pin@v6
         with:
